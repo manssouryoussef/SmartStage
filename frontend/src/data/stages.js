@@ -1,0 +1,58 @@
+// Donnees simulees (etape 3). Elles ne sont plus utilisees par stageService.js
+// depuis l'integration avec l'API (etape 10), mais restent comme jeu de reference.
+export const stages = [
+  {
+    id: 1,
+    titre: 'Stage developpeur React',
+    entreprise: 'WebMaroc',
+    ville: 'Rabat',
+    domaine: 'Developpement Web',
+    duree: '2 mois',
+    description: "Participation au developpement d'interfaces React pour une plateforme de e-commerce.",
+  },
+  {
+    id: 2,
+    titre: 'Stage Intelligence Artificielle',
+    entreprise: 'DataVision',
+    ville: 'Casablanca',
+    domaine: 'Intelligence Artificielle',
+    duree: '3 mois',
+    description: "Entrainement et evaluation de modeles de classification d'images avec Python.",
+  },
+  {
+    id: 3,
+    titre: 'Stage Data Analyst',
+    entreprise: 'AnalytiX',
+    ville: 'Rabat',
+    domaine: 'Data',
+    duree: '2 mois',
+    description: "Nettoyage de donnees, creation de tableaux de bord et analyse des indicateurs de vente.",
+  },
+  {
+    id: 4,
+    titre: 'Stage Developpeur Backend NestJS',
+    entreprise: 'CloudTech',
+    ville: 'Marrakech',
+    domaine: 'Developpement Web',
+    duree: '3 mois',
+    description: "Conception d'API REST avec NestJS, Prisma et MySQL.",
+  },
+  {
+    id: 5,
+    titre: 'Stage Administration Reseaux',
+    entreprise: 'NetSecure',
+    ville: 'Beni Mellal',
+    domaine: 'Reseaux',
+    duree: '1 mois',
+    description: 'Supervision du reseau local et mise en place de regles de securite.',
+  },
+  {
+    id: 6,
+    titre: 'Stage Developpement Mobile',
+    entreprise: 'AppFactory',
+    ville: 'Fes',
+    domaine: 'Mobile',
+    duree: '2 mois',
+    description: "Developpement d'une application mobile de suivi de livraisons.",
+  },
+]
